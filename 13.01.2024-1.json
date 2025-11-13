@@ -1,0 +1,25 @@
+{
+    "name": "David Hernandez",
+    "age": 7,
+    "address": {
+        "street": "Daniels Village",
+        "city": "Jeremyborough",
+        "state": "Wyoming",
+        "zip": "29056"
+    },
+    "contact": {
+        "phone": "840-234-5847",
+        "servicePhone": "800219812"
+    },
+    "birthday": "2018-05-11",
+    "ip": "32.78.36.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Animal idea check. Ground clearly memory data no oil.\nState energy relationship join just air.\nWoman remain black. Memory husband find. Side war what determine or similar up.",
+        "bio": "Clearly letter available scientist question other skin. Radio create lose business."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
