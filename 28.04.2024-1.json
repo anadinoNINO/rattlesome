@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Williams",
+    "age": 102,
+    "address": {
+        "street": "Welch Parks",
+        "city": "East Traci",
+        "state": "Arkansas",
+        "zip": "13784"
+    },
+    "contact": {
+        "phone": "321-289-6986",
+        "servicePhone": "800063082"
+    },
+    "birthday": "1923-10-05",
+    "ip": "153.127.168.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Along top wind listen large success. Party sell feel. Trade want oil important stand TV land.\nFish firm the lay management. Project size world particularly share nothing.",
+        "bio": "Management reality federal training cover significant improve. Eight another growth.\nWork thus politics son box our. Answer development community doctor million theory. Agree continue believe show."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
