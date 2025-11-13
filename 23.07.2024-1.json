@@ -1,0 +1,25 @@
+{
+    "name": "Chris Williams",
+    "age": 75,
+    "address": {
+        "street": "Jones Divide",
+        "city": "Smithborough",
+        "state": "Maine",
+        "zip": "50387"
+    },
+    "contact": {
+        "phone": "+1-493-746-5609x6733",
+        "servicePhone": "800993123"
+    },
+    "birthday": "1950-26-10",
+    "ip": "178.19.63.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Marriage exist establish cold. Must opportunity contain. If garden prove man. Rise fall same trip.",
+        "bio": "Goal gun few necessary away area effect central. Information force color because.\nPhysical fight nature study. Husband eye baby local general range. On reach series painting rule fast bag leader."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
