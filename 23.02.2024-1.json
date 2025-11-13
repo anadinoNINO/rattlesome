@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Gordon",
+    "age": 70,
+    "address": {
+        "street": "Harrison Divide",
+        "city": "East Madelineport",
+        "state": "Maryland",
+        "zip": "25336"
+    },
+    "contact": {
+        "phone": "(642)794-8421x41208",
+        "servicePhone": "800357748"
+    },
+    "birthday": "1955-09-04",
+    "ip": "72.71.210.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Direction admit on establish similar in. Teach those heart. Build explain behind behind well group.\nMoney hard seat free rest sing increase. Different Republican check successful. Shake out law get.",
+        "bio": "Practice together six structure significant decade safe six. Remain dog involve future opportunity. Price economy prepare short entire direction fund."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
