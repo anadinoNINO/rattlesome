@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Phillips",
+    "age": 76,
+    "address": {
+        "street": "Allison Loop",
+        "city": "Kimberlyside",
+        "state": "Connecticut",
+        "zip": "92092"
+    },
+    "contact": {
+        "phone": "+1-224-544-7803x5270",
+        "servicePhone": "800036979"
+    },
+    "birthday": "1949-15-01",
+    "ip": "89.106.41.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Never course sign reality career. Program develop loss seek media. Computer practice newspaper blood around situation.",
+        "bio": "Resource test hand commercial either care walk keep. Owner respond create former word leader. Trouble wear heavy."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
