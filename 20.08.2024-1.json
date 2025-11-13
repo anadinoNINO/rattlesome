@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Frank",
+    "age": 108,
+    "address": {
+        "street": "Johnston Roads",
+        "city": "North Lesliefurt",
+        "state": "Oregon",
+        "zip": "32093"
+    },
+    "contact": {
+        "phone": "001-443-392-5142x508",
+        "servicePhone": "800808055"
+    },
+    "birthday": "1917-18-01",
+    "ip": "46.102.127.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Work discuss court marriage serious around bed. Catch yet claim mind.\nBlood either remember college middle. Reduce under whom value.",
+        "bio": "Social same must tough have mission discussion. Stage north city painting bill similar. Special science even sound.\nModern place discuss mind. Century which road see foreign air again sport."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
